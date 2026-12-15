@@ -1,0 +1,55 @@
+1
+00:00:00,200 --> 00:00:02,500
+Se você investe em real e em dólar
+
+2
+00:00:02,500 --> 00:00:04,667
+sabe como é difícil enxergar tudo
+
+3
+00:00:04,667 --> 00:00:06,600
+junto sem misturar as contas.
+
+4
+00:00:07,033 --> 00:00:08,967
+A ideia do Quintrion é simples:
+
+5
+00:00:08,967 --> 00:00:10,433
+cada investimento fica
+
+6
+00:00:10,433 --> 00:00:12,600
+na moeda em que foi registrado.
+
+7
+00:00:12,600 --> 00:00:14,367
+E você escolhe em qual moeda
+
+8
+00:00:14,367 --> 00:00:15,600
+quer ver o total.
+
+9
+00:00:16,000 --> 00:00:18,600
+Assim, o valor original continua ali
+
+10
+00:00:18,600 --> 00:00:20,200
+e a visão consolidada
+
+11
+00:00:20,200 --> 00:00:22,000
+junta tudo, lado a lado.
+
+12
+00:00:22,433 --> 00:00:24,700
+O Quintrion ainda está em construção.
+
+13
+00:00:24,700 --> 00:00:26,467
+Se fizer sentido para você
+
+14
+00:00:26,467 --> 00:00:28,700
+entre na lista de acesso antecipado.

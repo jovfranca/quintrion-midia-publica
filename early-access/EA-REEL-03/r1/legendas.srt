@@ -1,0 +1,51 @@
+1
+00:00:00,200 --> 00:00:02,333
+Me responde rápido: quanto você
+
+2
+00:00:02,333 --> 00:00:04,500
+tem investido hoje, de verdade?
+
+3
+00:00:04,900 --> 00:00:07,833
+Se demorou para responder, é normal.
+
+4
+00:00:07,833 --> 00:00:09,700
+Com corretoras diferentes
+
+5
+00:00:09,700 --> 00:00:12,100
+real e dólar, extratos e planilhas
+
+6
+00:00:12,100 --> 00:00:14,500
+essa conta acaba ficando espalhada.
+
+7
+00:00:14,933 --> 00:00:17,133
+É por isso que estamos construindo
+
+8
+00:00:17,133 --> 00:00:18,767
+o Quintrion: para reunir
+
+9
+00:00:18,767 --> 00:00:20,567
+todos os seus investimentos
+
+10
+00:00:20,567 --> 00:00:22,800
+em um só lugar, em real e em dólar.
+
+11
+00:00:23,233 --> 00:00:25,133
+A inscrição na lista de acesso
+
+12
+00:00:25,133 --> 00:00:26,600
+antecipado é gratuita.
+
+13
+00:00:26,600 --> 00:00:27,900
+O link está na bio.

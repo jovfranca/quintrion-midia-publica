@@ -1,0 +1,63 @@
+1
+00:00:00,200 --> 00:00:02,867
+Duas pessoas investem o mesmo valor
+
+2
+00:00:02,867 --> 00:00:04,833
+na mesma taxa, pelo mesmo
+
+3
+00:00:04,833 --> 00:00:07,500
+prazo… e uma termina com muito mais.
+
+4
+00:00:07,500 --> 00:00:08,400
+Por quê?
+
+5
+00:00:08,800 --> 00:00:11,767
+Pensa em R$ 10.000 a 8% ao ano
+
+6
+00:00:11,767 --> 00:00:13,733
+durante 20 anos.
+
+7
+00:00:13,733 --> 00:00:16,433
+Se os juros rendem só sobre o valor
+
+8
+00:00:16,433 --> 00:00:19,433
+inicial, você chega a uns R$ 26.000.
+
+9
+00:00:19,433 --> 00:00:21,400
+Agora, se os juros
+
+10
+00:00:21,400 --> 00:00:23,967
+de cada ano também rendem
+
+11
+00:00:23,967 --> 00:00:27,133
+o total chega perto de R$ 46.610.
+
+12
+00:00:27,533 --> 00:00:30,133
+São mais de R$ 20.000 de diferença
+
+13
+00:00:30,133 --> 00:00:32,833
+só pelo efeito dos juros sobre juros.
+
+14
+00:00:33,233 --> 00:00:34,933
+Quer acompanhar essa evolução?
+
+15
+00:00:34,933 --> 00:00:36,367
+Entre na lista de acesso
+
+16
+00:00:36,367 --> 00:00:37,800
+antecipado do Quintrion.
