@@ -1,0 +1,187 @@
+1
+00:00:00,200 --> 00:00:01,800
+Sua carteira rendeu
+
+2
+00:00:01,800 --> 00:00:03,400
+10% nominal no ano
+
+3
+00:00:03,400 --> 00:00:05,833
+com inflação hipotética de 4,5%.
+
+4
+00:00:05,833 --> 00:00:08,067
+Quanto você ganhou de verdade
+
+5
+00:00:08,067 --> 00:00:09,667
+em poder de compra?
+
+6
+00:00:10,100 --> 00:00:12,200
+O rendimento nominal mostra quanto
+
+7
+00:00:12,200 --> 00:00:14,067
+aumentou o valor em dinheiro.
+
+8
+00:00:14,067 --> 00:00:15,867
+Se os preços subiram, porém
+
+9
+00:00:15,867 --> 00:00:17,600
+precisamos comparar o saldo
+
+10
+00:00:17,600 --> 00:00:19,033
+com o que ele compra.
+
+11
+00:00:19,433 --> 00:00:22,933
+Imagine R$ 100 investidos e uma cesta
+
+12
+00:00:22,933 --> 00:00:26,533
+de compras que custa os mesmos R$ 100.
+
+13
+00:00:26,533 --> 00:00:30,100
+Ao fim do ano, com inflação hipotética
+
+14
+00:00:30,100 --> 00:00:33,267
+de 4,5%, a cesta custa R$ 104,50.
+
+15
+00:00:33,267 --> 00:00:36,200
+O investimento chega a R$ 110.
+
+16
+00:00:36,633 --> 00:00:38,933
+Os R$ 110 compram a cesta e deixam
+
+17
+00:00:38,933 --> 00:00:40,333
+dinheiro sobrando.
+
+18
+00:00:40,333 --> 00:00:42,233
+Para medir o ganho de poder
+
+19
+00:00:42,233 --> 00:00:44,033
+de compra, usamos o preço
+
+20
+00:00:44,033 --> 00:00:46,167
+atual da cesta como referência.
+
+21
+00:00:46,600 --> 00:00:49,100
+Dividindo 110 por 104,50
+
+22
+00:00:49,100 --> 00:00:51,033
+chegamos a 1,0526.
+
+23
+00:00:51,033 --> 00:00:53,867
+Você consegue comprar a cesta
+
+24
+00:00:53,867 --> 00:00:56,600
+inteira de antes e ainda tem
+
+25
+00:00:56,600 --> 00:00:59,433
+o equivalente a cerca de 5,3%
+
+26
+00:00:59,433 --> 00:01:01,767
+do preço dela sobrando.
+
+27
+00:01:02,167 --> 00:01:04,467
+Veja por outro caminho.
+
+28
+00:01:04,467 --> 00:01:06,300
+Depois de comprar
+
+29
+00:01:06,300 --> 00:01:08,533
+a cesta por R$ 104,50
+
+30
+00:01:08,533 --> 00:01:11,067
+sobram R$ 5,50 dos R$ 110.
+
+31
+00:01:11,067 --> 00:01:13,867
+Dividir essa sobra pelo preço
+
+32
+00:01:13,867 --> 00:01:16,967
+da cesta dá aproximadamente 5,3%.
+
+33
+00:01:16,967 --> 00:01:20,467
+É o mesmo resultado da conta anterior.
+
+34
+00:01:20,867 --> 00:01:23,300
+O atalho de subtrair a inflação
+
+35
+00:01:23,300 --> 00:01:25,333
+do rendimento daria 5,5%.
+
+36
+00:01:25,333 --> 00:01:26,933
+É uma aproximação.
+
+37
+00:01:26,933 --> 00:01:29,100
+A divisão considera as duas
+
+38
+00:01:29,100 --> 00:01:30,933
+variações em conjunto.
+
+39
+00:01:31,333 --> 00:01:33,333
+Em outros períodos, o resultado
+
+40
+00:01:33,333 --> 00:01:35,567
+depende do rendimento e da inflação.
+
+41
+00:01:35,567 --> 00:01:37,300
+O exemplo permite entender
+
+42
+00:01:37,300 --> 00:01:38,867
+o que o saldo adicional
+
+43
+00:01:38,867 --> 00:01:40,100
+consegue comprar.
+
+44
+00:01:40,500 --> 00:01:41,767
+Essa distinção ajuda
+
+45
+00:01:41,767 --> 00:01:43,333
+a acompanhar sua carteira.
+
+46
+00:01:43,333 --> 00:01:44,533
+Conheça a proposta
+
+47
+00:01:44,533 --> 00:01:46,300
+do Quintrion pelo link da bio.
