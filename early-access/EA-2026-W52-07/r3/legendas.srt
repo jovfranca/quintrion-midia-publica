@@ -1,0 +1,223 @@
+1
+00:00:00,200 --> 00:00:02,433
+Sua carteira saiu da meta de alocação.
+
+2
+00:00:02,433 --> 00:00:03,933
+Será que precisa vender
+
+3
+00:00:03,933 --> 00:00:05,467
+alguma coisa para voltar
+
+4
+00:00:05,467 --> 00:00:07,367
+à estratégia que você escolheu?
+
+5
+00:00:07,367 --> 00:00:09,333
+Vamos entender uma possibilidade.
+
+6
+00:00:09,767 --> 00:00:12,200
+A meta de alocação indica quanto
+
+7
+00:00:12,200 --> 00:00:14,433
+você gostaria que cada classe
+
+8
+00:00:14,433 --> 00:00:17,067
+representasse no total da carteira.
+
+9
+00:00:17,067 --> 00:00:18,733
+Aqui vamos usar duas
+
+10
+00:00:18,733 --> 00:00:20,900
+classes fictícias, com metas
+
+11
+00:00:20,900 --> 00:00:23,033
+de 60% para A e 40% para B.
+
+12
+00:00:23,433 --> 00:00:25,700
+Imagine R$ 700 na classe
+
+13
+00:00:25,700 --> 00:00:27,367
+A e R$ 300 na B.
+
+14
+00:00:27,367 --> 00:00:29,233
+Somando os valores
+
+15
+00:00:29,233 --> 00:00:31,567
+a carteira vale R$ 1.000.
+
+16
+00:00:31,567 --> 00:00:34,000
+O peso de A é 700 dividido
+
+17
+00:00:34,000 --> 00:00:35,800
+por 1.000, ou 70%.
+
+18
+00:00:35,800 --> 00:00:38,300
+B representa os outros 30%.
+
+19
+00:00:38,700 --> 00:00:40,967
+A está 10 pontos percentuais
+
+20
+00:00:40,967 --> 00:00:43,367
+acima da meta de 60%, enquanto
+
+21
+00:00:43,367 --> 00:00:45,700
+B está abaixo da meta de 40%.
+
+22
+00:00:45,700 --> 00:00:47,900
+Pareceria necessário vender
+
+23
+00:00:47,900 --> 00:00:50,167
+A para mudar a distribuição
+
+24
+00:00:50,167 --> 00:00:52,833
+mas podemos observar outro efeito.
+
+25
+00:00:53,267 --> 00:00:56,433
+Imagine um aporte de R$ 100, dirigido
+
+26
+00:00:56,433 --> 00:00:59,600
+todo para B nesse exemplo, sem venda.
+
+27
+00:00:59,600 --> 00:01:02,333
+B cresce de R$ 300 para R$ 400
+
+28
+00:01:02,333 --> 00:01:04,967
+A continua em R$ 700 e o total
+
+29
+00:01:04,967 --> 00:01:07,533
+da carteira passa a R$ 1.100.
+
+30
+00:01:07,967 --> 00:01:10,500
+O valor de A ficou igual
+
+31
+00:01:10,500 --> 00:01:13,933
+mas agora é parte de um total maior.
+
+32
+00:01:13,933 --> 00:01:16,700
+Divida os mesmos R$ 700 pelo
+
+33
+00:01:16,700 --> 00:01:19,700
+novo total de R$ 1.100 e o peso
+
+34
+00:01:19,700 --> 00:01:22,167
+cai para cerca de 63,6%.
+
+35
+00:01:22,167 --> 00:01:25,000
+B representa os outros 36,4%.
+
+36
+00:01:25,433 --> 00:01:27,467
+Compare os momentos.
+
+37
+00:01:27,467 --> 00:01:30,733
+Antes do aporte, A representava 70%
+
+38
+00:01:30,733 --> 00:01:32,300
+depois, 63,6%.
+
+39
+00:01:32,300 --> 00:01:34,567
+A meta continua em 60%
+
+40
+00:01:34,567 --> 00:01:37,567
+e faltam 3,6 pontos percentuais.
+
+41
+00:01:37,567 --> 00:01:39,433
+O aporte aproximou
+
+42
+00:01:39,433 --> 00:01:42,167
+a carteira da meta sem venda.
+
+43
+00:01:42,567 --> 00:01:44,067
+Para isolar o efeito
+
+44
+00:01:44,067 --> 00:01:45,500
+mantivemos os preços
+
+45
+00:01:45,500 --> 00:01:47,467
+fixos e não incluímos custos.
+
+46
+00:01:47,467 --> 00:01:49,167
+Na realidade, o resultado
+
+47
+00:01:49,167 --> 00:01:51,067
+depende dos preços, do valor
+
+48
+00:01:51,067 --> 00:01:53,500
+dos aportes e da distribuição inicial.
+
+49
+00:01:53,500 --> 00:01:55,567
+É uma explicação da matemática
+
+50
+00:01:55,567 --> 00:01:57,133
+sem recomendar ativos.
+
+51
+00:01:57,533 --> 00:01:59,333
+Enxergar a carteira de hoje
+
+52
+00:01:59,333 --> 00:02:01,400
+a projeção após um aporte e a meta
+
+53
+00:02:01,400 --> 00:02:03,733
+ajuda a entender essas possibilidades.
+
+54
+00:02:03,733 --> 00:02:05,467
+É o que estamos construindo
+
+55
+00:02:05,467 --> 00:02:07,700
+no simulador de aportes do Quintrion.
+
+56
+00:02:07,700 --> 00:02:09,333
+Conheça pelo link da bio.
