@@ -1,0 +1,79 @@
+1
+00:00:00,200 --> 00:00:01,633
+Chega dezembro e você
+
+2
+00:00:01,633 --> 00:00:03,233
+resolve finalmente fechar
+
+3
+00:00:03,233 --> 00:00:04,933
+as contas da sua carteira.
+
+4
+00:00:04,933 --> 00:00:06,233
+Parece simples, né?
+
+5
+00:00:06,667 --> 00:00:08,300
+Só que tem três extratos
+
+6
+00:00:08,300 --> 00:00:10,600
+uma parte em dólar e uma aba que ainda
+
+7
+00:00:10,600 --> 00:00:12,467
+precisa do câmbio das compras.
+
+8
+00:00:12,467 --> 00:00:13,967
+Quando acha que acabou
+
+9
+00:00:13,967 --> 00:00:15,967
+falta conferir alguma transação.
+
+10
+00:00:16,733 --> 00:00:19,333
+Aí você salva de novo como planilha
+
+11
+00:00:19,333 --> 00:00:21,600
+final, versão dois, agora vai.
+
+12
+00:00:21,600 --> 00:00:23,633
+E torce para ser a última.
+
+13
+00:00:24,067 --> 00:00:26,333
+Uma forma de simplificar essa rotina
+
+14
+00:00:26,333 --> 00:00:28,567
+é guardar a moeda e o câmbio da data
+
+15
+00:00:28,567 --> 00:00:30,567
+de cada compra, desde o começo.
+
+16
+00:00:30,967 --> 00:00:32,200
+É isso que estamos
+
+17
+00:00:32,200 --> 00:00:33,767
+construindo no Quintrion
+
+18
+00:00:33,767 --> 00:00:35,667
+real e dólar na mesma carteira.
+
+19
+00:00:35,667 --> 00:00:37,567
+Envie para quem se identificou.
+
+20
+00:00:37,567 --> 00:00:39,133
+Conheça pelo link da bio.
