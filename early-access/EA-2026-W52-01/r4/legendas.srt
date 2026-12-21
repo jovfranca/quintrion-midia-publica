@@ -1,0 +1,131 @@
+1
+00:00:00,200 --> 00:00:02,033
+A ação caiu 10% em dólar.
+
+2
+00:00:02,033 --> 00:00:04,067
+Será que você necessariamente
+
+3
+00:00:04,067 --> 00:00:05,900
+perdeu dinheiro em reais?
+
+4
+00:00:05,900 --> 00:00:07,833
+Vamos entender a diferença.
+
+5
+00:00:08,267 --> 00:00:09,867
+Imagine que você comprou
+
+6
+00:00:09,867 --> 00:00:11,333
+uma ação no exterior
+
+7
+00:00:11,333 --> 00:00:13,567
+mas acompanha sua carteira em reais.
+
+8
+00:00:13,567 --> 00:00:15,567
+O preço da ação varia em dólar
+
+9
+00:00:15,567 --> 00:00:17,600
+e a conversão depende do câmbio.
+
+10
+00:00:18,033 --> 00:00:20,200
+Vamos supor que você investiu
+
+11
+00:00:20,200 --> 00:00:21,933
+R$ 100 e a ação perdeu
+
+12
+00:00:21,933 --> 00:00:23,667
+10% do valor em dólar.
+
+13
+00:00:23,667 --> 00:00:25,633
+Se o câmbio ficasse igual
+
+14
+00:00:25,633 --> 00:00:28,000
+sua posição valeria agora R$ 90.
+
+15
+00:00:28,400 --> 00:00:29,800
+Mas imagine que
+
+16
+00:00:29,800 --> 00:00:31,433
+nesse mesmo período
+
+17
+00:00:31,433 --> 00:00:33,400
+o dólar tenha subido 15%.
+
+18
+00:00:33,400 --> 00:00:35,600
+Os dólares que restaram valem
+
+19
+00:00:35,600 --> 00:00:37,500
+mais reais, então a alta
+
+20
+00:00:37,500 --> 00:00:39,867
+do câmbio incide sobre os R$ 90.
+
+21
+00:00:40,300 --> 00:00:42,200
+Fazendo a conta
+
+22
+00:00:42,200 --> 00:00:45,033
+90 vezes 1,15 dá R$ 103,50.
+
+23
+00:00:45,033 --> 00:00:48,567
+Comparado aos R$ 100 iniciais, isso
+
+24
+00:00:48,567 --> 00:00:52,267
+representa um ganho de 3,5% em reais.
+
+25
+00:00:52,667 --> 00:00:54,400
+Perceba que o ganho em reais
+
+26
+00:00:54,400 --> 00:00:55,933
+não significa que a ação
+
+27
+00:00:55,933 --> 00:00:57,200
+valorizou em dólar.
+
+28
+00:00:57,200 --> 00:00:58,700
+É a conversão que mudou
+
+29
+00:00:58,700 --> 00:01:00,567
+o resultado da nossa simulação.
+
+30
+00:01:01,000 --> 00:01:02,700
+Por isso faz sentido guardar
+
+31
+00:01:02,700 --> 00:01:04,833
+a moeda e o câmbio de cada transação.
+
+32
+00:01:04,833 --> 00:01:06,033
+Conheça a proposta
+
+33
+00:01:06,033 --> 00:01:07,833
+do Quintrion pelo link da bio.
