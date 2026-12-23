@@ -1,0 +1,219 @@
+1
+00:00:00,200 --> 00:00:03,667
+Seu investimento lá fora subiu 20%.
+
+2
+00:00:03,667 --> 00:00:05,633
+Mas, quando você abre a carteira
+
+3
+00:00:05,633 --> 00:00:08,267
+em reais, aparecem só 2%.
+
+4
+00:00:08,267 --> 00:00:10,233
+Ninguém errou a conta, e nenhuma
+
+5
+00:00:10,233 --> 00:00:12,200
+taxa escondida levou o seu dinheiro.
+
+6
+00:00:12,200 --> 00:00:14,800
+Então, para onde foi o resto?
+
+7
+00:00:14,800 --> 00:00:16,800
+Para descobrir, vamos usar
+
+8
+00:00:16,800 --> 00:00:18,967
+uma máquina com duas réguas.
+
+9
+00:00:18,967 --> 00:00:20,400
+A de baixo mede quanto
+
+10
+00:00:20,400 --> 00:00:22,033
+você tem em dólares.
+
+11
+00:00:22,033 --> 00:00:23,433
+A do lado mede quanto
+
+12
+00:00:23,433 --> 00:00:25,433
+custa cada dólar em reais.
+
+13
+00:00:25,433 --> 00:00:27,400
+Você começa com US$ 100
+
+14
+00:00:27,400 --> 00:00:29,700
+e cada dólar custa R$ 5,00.
+
+15
+00:00:29,700 --> 00:00:31,100
+A placa tem cem
+
+16
+00:00:31,100 --> 00:00:32,600
+de comprimento e cinco
+
+17
+00:00:32,600 --> 00:00:33,667
+de profundidade.
+
+18
+00:00:33,667 --> 00:00:35,900
+A área dela é o seu dinheiro
+
+19
+00:00:35,900 --> 00:00:38,233
+em reais: R$ 500.
+
+20
+00:00:38,233 --> 00:00:41,500
+Agora o investimento sobe 20%
+
+21
+00:00:41,500 --> 00:00:44,967
+e os seus US$ 100 viram US$ 120.
+
+22
+00:00:44,967 --> 00:00:47,933
+A placa estica, mas só no comprimento.
+
+23
+00:00:47,933 --> 00:00:49,600
+Com o dólar parado
+
+24
+00:00:49,600 --> 00:00:52,633
+esse pedaço novo vale R$ 100 a mais.
+
+25
+00:00:52,633 --> 00:00:54,200
+Só que, no mesmo período
+
+26
+00:00:54,200 --> 00:00:59,667
+o dólar caiu 15% e foi para R$ 4,25.
+
+27
+00:00:59,667 --> 00:01:02,133
+Você continua com US$ 120
+
+28
+00:01:02,133 --> 00:01:04,967
+mas a placa encolhe na profundidade.
+
+29
+00:01:04,967 --> 00:01:07,967
+E a faixa que sai leva R$ 90 embora.
+
+30
+00:01:07,967 --> 00:01:09,500
+Repare que não é só fazer
+
+31
+00:01:09,500 --> 00:01:12,333
+20 menos 15, o que daria 5%.
+
+32
+00:01:12,333 --> 00:01:15,000
+A queda do dólar também pegou o pedaço
+
+33
+00:01:15,000 --> 00:01:17,367
+que você tinha acabado de ganhar.
+
+34
+00:01:17,367 --> 00:01:19,567
+Esse cantinho vale R$ 15
+
+35
+00:01:19,567 --> 00:01:22,567
+e são justamente os 3% que faltam.
+
+36
+00:01:22,567 --> 00:01:24,233
+Olhando de cima, fica claro.
+
+37
+00:01:24,233 --> 00:01:25,967
+O pontilhado é a placa
+
+38
+00:01:25,967 --> 00:01:27,967
+do começo, com R$ 500.
+
+39
+00:01:27,967 --> 00:01:30,867
+A placa de agora tem R$ 510.
+
+40
+00:01:30,867 --> 00:01:33,400
+Ela cresceu 20% de um lado
+
+41
+00:01:33,400 --> 00:01:35,633
+encolheu 15% do outro
+
+42
+00:01:35,633 --> 00:01:38,733
+e o que sobrou em reais foram 2%.
+
+43
+00:01:38,733 --> 00:01:41,167
+E a máquina anda para os dois lados.
+
+44
+00:01:41,167 --> 00:01:43,133
+Se o dólar tivesse subido os mesmos
+
+45
+00:01:43,133 --> 00:01:48,400
+15%, você teria R$ 690, ou 38% a mais.
+
+46
+00:01:48,400 --> 00:01:50,167
+O investimento é o mesmo.
+
+47
+00:01:50,167 --> 00:01:53,067
+O que muda é a moeda em que você olha.
+
+48
+00:01:53,067 --> 00:01:55,400
+Por isso, quando você investe fora
+
+49
+00:01:55,400 --> 00:01:57,067
+vale separar duas perguntas:
+
+50
+00:01:57,067 --> 00:01:59,800
+quanto o ativo rendeu na moeda dele
+
+51
+00:01:59,800 --> 00:02:02,300
+e quanto o câmbio mexeu no resultado.
+
+52
+00:02:02,300 --> 00:02:03,467
+Conheça o Quintrion
+
+53
+00:02:03,467 --> 00:02:05,200
+acompanhe o seu patrimônio
+
+54
+00:02:05,200 --> 00:02:06,767
+em diferentes moedas e entre
+
+55
+00:02:06,767 --> 00:02:08,567
+na lista de acesso antecipado.

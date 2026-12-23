@@ -1,0 +1,275 @@
+1
+00:00:00,200 --> 00:00:01,933
+Esses dois ativos balançam
+
+2
+00:00:01,933 --> 00:00:03,567
+exatamente a mesma coisa.
+
+3
+00:00:03,567 --> 00:00:06,300
+Mesmo assim, juntos numa carteira
+
+4
+00:00:06,300 --> 00:00:08,467
+eles podem sacudir tudo
+
+5
+00:00:08,467 --> 00:00:10,600
+ou quase não sair do lugar.
+
+6
+00:00:10,600 --> 00:00:12,033
+E a diferença não está
+
+7
+00:00:12,033 --> 00:00:13,567
+em nenhum dos dois.
+
+8
+00:00:13,567 --> 00:00:15,500
+Está no ritmo entre eles.
+
+9
+00:00:15,500 --> 00:00:16,900
+Funciona assim.
+
+10
+00:00:16,900 --> 00:00:17,967
+Cada haste mostra
+
+11
+00:00:17,967 --> 00:00:19,700
+o retorno de um ativo.
+
+12
+00:00:19,700 --> 00:00:21,833
+Se a esfera sobe, ele ganhou.
+
+13
+00:00:21,833 --> 00:00:23,533
+Se desce, perdeu.
+
+14
+00:00:23,533 --> 00:00:25,100
+O verde é o ativo A
+
+15
+00:00:25,100 --> 00:00:26,733
+o laranja é o ativo B
+
+16
+00:00:26,733 --> 00:00:28,200
+e os dois oscilam entre
+
+17
+00:00:28,200 --> 00:00:31,067
+mais 10% e menos 10%.
+
+18
+00:00:31,067 --> 00:00:32,800
+Uma barra liga um ao outro
+
+19
+00:00:32,800 --> 00:00:34,367
+e ela estica e encolhe
+
+20
+00:00:34,367 --> 00:00:35,800
+conforme eles se mexem.
+
+21
+00:00:35,800 --> 00:00:37,933
+A esfera branca fica sempre
+
+22
+00:00:37,933 --> 00:00:39,533
+no meio, porque a carteira
+
+23
+00:00:39,533 --> 00:00:41,333
+tem metade em cada um.
+
+24
+00:00:41,333 --> 00:00:43,967
+A altura dela é o retorno da carteira.
+
+25
+00:00:43,967 --> 00:00:47,233
+Primeiro teste: os dois em sincronia.
+
+26
+00:00:47,233 --> 00:00:50,100
+Quando A sobe 10%, B sobe junto
+
+27
+00:00:50,100 --> 00:00:53,200
+e a carteira também vai a 10%.
+
+28
+00:00:53,200 --> 00:00:54,400
+Na queda é igual.
+
+29
+00:00:54,400 --> 00:00:56,867
+São dois ativos, mas a carteira
+
+30
+00:00:56,867 --> 00:00:59,100
+balança como se fosse um só.
+
+31
+00:00:59,100 --> 00:01:01,633
+Segundo teste: vamos atrasar o B.
+
+32
+00:01:01,633 --> 00:01:04,300
+Agora, quando A chega ao topo
+
+33
+00:01:04,300 --> 00:01:06,567
+B ainda está passando pelo zero
+
+34
+00:01:06,567 --> 00:01:09,500
+e a carteira fica no meio do caminho.
+
+35
+00:01:09,500 --> 00:01:12,067
+Ela continua balançando, só que menos.
+
+36
+00:01:12,067 --> 00:01:16,167
+Em vez de 10%, vai até cerca de 7%
+
+37
+00:01:16,167 --> 00:01:18,500
+para cima e para baixo.
+
+38
+00:01:18,500 --> 00:01:19,600
+Terceiro teste:
+
+39
+00:01:19,600 --> 00:01:21,233
+um faz exatamente
+
+40
+00:01:21,233 --> 00:01:22,667
+o contrário do outro.
+
+41
+00:01:22,667 --> 00:01:26,500
+A sobe 10%, B cai 10%
+
+42
+00:01:26,500 --> 00:01:29,067
+e a barra vira uma gangorra.
+
+43
+00:01:29,067 --> 00:01:30,700
+O centro não sai do zero.
+
+44
+00:01:30,700 --> 00:01:32,567
+Os dois ativos continuam
+
+45
+00:01:32,567 --> 00:01:34,367
+tão agitados quanto antes
+
+46
+00:01:34,367 --> 00:01:36,667
+mas a carteira ficou parada.
+
+47
+00:01:36,667 --> 00:01:38,567
+Agora compare os três testes.
+
+48
+00:01:38,567 --> 00:01:40,433
+As ondas coloridas são
+
+49
+00:01:40,433 --> 00:01:41,967
+sempre do mesmo tamanho.
+
+50
+00:01:41,967 --> 00:01:44,100
+O que muda é a onda branca
+
+51
+00:01:44,100 --> 00:01:45,000
+a da carteira.
+
+52
+00:01:45,000 --> 00:01:47,767
+Quem decide isso é a sincronia entre
+
+53
+00:01:47,767 --> 00:01:51,100
+os ativos, e ela tem nome: correlação.
+
+54
+00:01:51,100 --> 00:01:53,700
+Só não dá para levar ao pé da letra.
+
+55
+00:01:53,700 --> 00:01:55,067
+Na vida real, oposição
+
+56
+00:01:55,067 --> 00:01:56,867
+perfeita quase não existe
+
+57
+00:01:56,867 --> 00:01:59,167
+e a correlação muda com o tempo
+
+58
+00:01:59,167 --> 00:02:00,967
+principalmente nas crises.
+
+59
+00:02:00,967 --> 00:02:03,133
+E repare que, parada no zero
+
+60
+00:02:03,133 --> 00:02:05,767
+a carteira também não ganhou nada.
+
+61
+00:02:05,767 --> 00:02:07,500
+Por isso, a pergunta não
+
+62
+00:02:07,500 --> 00:02:10,300
+é só quantos ativos você tem.
+
+63
+00:02:10,300 --> 00:02:12,833
+É quantos deles se mexem juntos.
+
+64
+00:02:12,833 --> 00:02:14,167
+Diversificar vai além
+
+65
+00:02:14,167 --> 00:02:15,333
+de acumular ativos.
+
+66
+00:02:15,333 --> 00:02:16,867
+Conheça o Quintrion
+
+67
+00:02:16,867 --> 00:02:18,133
+compreenda melhor
+
+68
+00:02:18,133 --> 00:02:19,633
+a sua carteira e entre
+
+69
+00:02:19,633 --> 00:02:20,867
+na lista de espera.
