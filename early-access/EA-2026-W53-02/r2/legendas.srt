@@ -1,0 +1,155 @@
+1
+00:00:00,200 --> 00:00:02,133
+A classe A vale o mesmo
+
+2
+00:00:02,133 --> 00:00:03,400
+mas perdeu peso.
+
+3
+00:00:04,367 --> 00:00:06,467
+Como o peso cai sem vender nada?
+
+4
+00:00:06,467 --> 00:00:09,867
+Imagine uma carteira com duas classes.
+
+5
+00:00:09,867 --> 00:00:12,667
+Na classe A, você tem R$ 700.
+
+6
+00:00:13,067 --> 00:00:15,433
+Na segunda, você tem R$ 300.
+
+7
+00:00:15,433 --> 00:00:17,867
+Os preços ficam parados e a gente
+
+8
+00:00:17,867 --> 00:00:19,400
+deixa os custos de fora
+
+9
+00:00:19,400 --> 00:00:21,933
+para enxergar só o efeito do aporte.
+
+10
+00:00:22,367 --> 00:00:23,833
+Somando as duas classes
+
+11
+00:00:23,833 --> 00:00:25,000
+você tem R$ 1.000.
+
+12
+00:00:25,000 --> 00:00:28,767
+A primeira ocupa 70% da carteira.
+
+13
+00:00:28,767 --> 00:00:30,433
+Esse é o ponto de partida.
+
+14
+00:00:31,033 --> 00:00:32,267
+Você escolheu uma meta
+
+15
+00:00:32,267 --> 00:00:34,367
+de 60% para a classe A.
+
+16
+00:00:34,367 --> 00:00:37,200
+Compare com os 70% de hoje.
+
+17
+00:00:37,700 --> 00:00:40,300
+Agora, você aporta R$ 100 na classe B.
+
+18
+00:00:40,300 --> 00:00:43,300
+A classe A continua com R$ 700.
+
+19
+00:00:43,300 --> 00:00:45,000
+Qual é o seu palpite?
+
+20
+00:00:45,000 --> 00:00:46,933
+A classe A chega à meta?
+
+21
+00:00:48,367 --> 00:00:50,500
+O total agora é de R$ 1.100.
+
+22
+00:00:50,500 --> 00:00:52,900
+A primeira classe continua valendo
+
+23
+00:00:52,900 --> 00:00:55,000
+o mesmo, só que passou a ocupar
+
+24
+00:00:55,000 --> 00:00:56,733
+uma parte menor desse total.
+
+25
+00:00:57,167 --> 00:01:00,000
+Dividindo R$ 700 por R$ 1.100
+
+26
+00:01:00,000 --> 00:01:04,033
+a gente chega a cerca de 63,6%.
+
+27
+00:01:04,033 --> 00:01:06,033
+Ficou mais perto da meta.
+
+28
+00:01:06,433 --> 00:01:09,567
+Mas a primeira classe ainda está 3,6
+
+29
+00:01:09,567 --> 00:01:11,867
+pontos percentuais acima da meta.
+
+30
+00:01:11,867 --> 00:01:14,333
+Sem o aporte, com os mesmos preços
+
+31
+00:01:14,333 --> 00:01:16,633
+a distância continuaria em 10 pontos.
+
+32
+00:01:17,100 --> 00:01:18,767
+É essa comparação que estamos
+
+33
+00:01:18,767 --> 00:01:20,100
+construindo no simulador
+
+34
+00:01:20,100 --> 00:01:21,833
+de aportes do Quintrion.
+
+35
+00:01:21,833 --> 00:01:24,067
+Você vê o peso de hoje, o resultado
+
+36
+00:01:24,067 --> 00:01:26,400
+do exemplo e a sua meta, lado a lado.
+
+37
+00:01:27,767 --> 00:01:28,900
+A estratégia é sua.
+
+38
+00:01:28,900 --> 00:01:30,733
+Conheça a lista de acesso
+
+39
+00:01:30,733 --> 00:01:32,300
+antecipado no link da bio.
